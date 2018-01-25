@@ -4,12 +4,13 @@
 
 * 누적 분포 함수는 어떤 확률 분포에 대해서, 확률 변수가 특정 값보다 작거나 같은 확률을 나타낸다.<br/>
 
-* 실수 범위를 가지는 확률 변수 X의 Cumulative distribution function는
+* 실수 범위를 가지는 확률 변수 X의 누적 분포 함수<br/> 
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/24a9096044930be36a570eadcf787c0cfafa20dd)
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4080d882376474e2d20b1f5d942f890539308c6f)<br/>
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/196e1cf3f666dc8c65f1bd0dc1304a0fe0c4e002)<br/>
 
 
-* 확률 변수가 여러 개일 경우의 누적 분포 함수<br/>
+* 확률 변수가 여러 개(X, Y)일 경우의 누적 분포 함수<br/>
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1923cc350213dcd3809928b4f2270de1b725cc47)
 
