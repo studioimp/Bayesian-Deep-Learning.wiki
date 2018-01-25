@@ -21,7 +21,7 @@ Prior(사전확률), Likelihood(가능도, 우도), Posterior(사후확률) 을 
 * ![A](https://wikimedia.org/api/rest_v1/media/math/render/svg/7daff47fa58cdfd29dc333def748ff5fa4c923e3)의 확률은 ![B](https://wikimedia.org/api/rest_v1/media/math/render/svg/47136aad860d145f75f3eed3022df827cee94d7a)가 관측된 후 ![P(A)](https://wikimedia.org/api/rest_v1/media/math/render/svg/4f264d19e21604793c6dc54f8044df454db82744)에서 ![P(A|B)](https://wikimedia.org/api/rest_v1/media/math/render/svg/2133a4f7790e55022dcc8e9f889dfffe4b177c5e)로 변화하며, 베이즈 정리는 이 때의 변화를 계산하는 방법을 제공한다.
 <hr/>
 
-### Bayesian inference (베이즈 추론)
+## Bayesian inference (베이즈 추론)
 * 추론 대상의 사전 확률과 추가적인 정보를 통해 해당 대상의 사후 확률을 추론하는 방법.
 * 베이즈 추론은 베이즈 확률론을 기반으로 하며, 이는 추론하는 대상을 확률변수로 보아 그 변수의 확률분포를 추정하는 것을 의미.
 
