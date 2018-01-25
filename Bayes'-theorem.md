@@ -23,7 +23,7 @@ Prior(사전확률), Likelihood(가능도, 우도), Posterior(사후확률) 을 
 
 ## Bayesian inference (베이즈 추론)
 * 추론 대상의 사전 확률과 추가적인 정보를 통해 해당 대상의 사후 확률을 추론하는 방법.
-* 베이즈 추론은 베이즈 확률론을 기반으로 하며, 이는 추론하는 대상을 확률변수로 보아 그 변수의 확률분포를 추정하는 것을 의미.
+* 베이즈 확률론을 기반으로, 추론하는 대상을 확률변수로 보아 그 변수의 확률분포를 추정하는 방법.
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/a9deb72fb98d404146f831e7ba2aa03100cbfc8e)
 
